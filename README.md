@@ -6,7 +6,7 @@
 
 **Answer on December 28, 2026:** HOLD for 12 months, with a $570 price target against a $619.51 share price. I would buy at $495 or lower and sell at $635 or higher.
 
-![Summary tab of the Excel model](images/summary-tab.png)
+![Summary tab of the Excel model](summary-tab.png)
 
 ## How the target is built
 
@@ -40,7 +40,7 @@ To use the Excel file, open it on GitHub and click the download button. Yellow c
 
 ## The pitch
 
-![All ten slides](images/pitch-slides.png)
+![All ten slides](pitch-slides.png)
 
 ## Sources
 
